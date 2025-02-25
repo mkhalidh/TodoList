@@ -80,3 +80,9 @@ This project is open-source and available under the **MIT License**.
 
 Happy Planning! 🎯🚀
 
+## Screenshot
+![S1](public/S1.jpg)
+![S2](public/S2.jpg)
+![S3](public/S3.jpg)
+![S4](public/S4.jpg)
+![S5](public/S5.jpg)
